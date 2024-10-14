@@ -30,4 +30,9 @@ Existen varios dockers como el **Docker-Engin, Imagen-Docker,Contenedor-Docker,D
 
 **3.** **Simulación de Infraestructuras Complejas:** Docker Compose posibilita la coordinación de varios contenedores para simular servicios tales como bases de datos, servicios web y microservicios, lo que simplifica el desarrollo y la evaluación de aplicaciones dispersas.
 
+**# Bibliografía:**
+Kinsta. (2023, 13 enero). Qué es Docker: Una Guía Completa. Kinsta®. https://kinsta.com/es/base-de-conocimiento/que-es-docker/
+
+Medina, P. (2024, 11 junio). Docker y kubernetes: guía completa de implementación y beneficios - LatinCloud.com. LatinCloud Blog. https://latincloud.com/blog/dockers-y-kubernetes-guia-implementacion/
+
 
