@@ -13,3 +13,6 @@ Docker opera con contenedores. Estos pueden incorporar elementos reutilizables c
 
 Existen varios dockers como el **Docker-Engin, Imagen-Docker,Contenedor-Docker,Doker-Compose,Dockerfile.**
 
+# **Ventajas y Desventajas**
+
+
